@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# venv
+.venv/
+venv/
+env/
+ENV/
+
+# editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# output
+figures_validation/
+xgb_*.pkl
+train_genes_*.json
+GSE*_ensembl_to_symbol_mapping.json
